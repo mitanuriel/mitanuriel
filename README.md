@@ -1,6 +1,6 @@
 # Hi, I'm Elina 👋
 
-I'm a software developer in Denmark, finishing my AP degree in Computer Science (Datamatiker). My focus is QA, test automation and release validation.
+I'm a software developer in Denmark, finishing my AP degree in Computer Science. My focus is QA, test automation and release validation.
 
 ## Projects and contributions
 
