@@ -5,13 +5,13 @@ I'm a software developer in Denmark, finishing my AP degree in Computer Science 
 ## Projects and contributions
 
 - **[AgentOps Guardian](https://github.com/mitanuriel/agentSecOps_Guardian)**  
-  A Mistral AI hackathon project that monitors AI agents for prompt injection attempts and workflow failures.
+  I [fixed the CI workflow](https://github.com/mitanuriel/agentSecOps_Guardian/pull/7) and automated integration testing.
 
 - **[gguf-analyzer](https://github.com/mitanuriel/gguf_analyzer)**  
-  A Rust command-line tool for inspecting and editing metadata in GGUF model files.
+  I added [CLI commands](https://github.com/mitanuriel/gguf_analyzer/pull/8) for fetching models and reading Hugging Face model cards.
 
 - **[Syncable CLI](https://github.com/syncable-dev/syncable-cli)**  
-  I [contributed commands](https://github.com/syncable-dev/syncable-cli/pull/330) that generate CI/CD pipelines for building, testing and deploying software.
+  I [implemented commands](https://github.com/syncable-dev/syncable-cli/pull/330) to generate CI/CD pipelines.
 
 - **[Anskaffelsesplatform](https://github.com/mitanuriel/anskaffelsesplatform)**  
-  I used a Vejle Kommune IT procurement case to study [requirements traceability and consistency analysis](https://github.com/mitanuriel/anskaffelsesplatform/blob/main/specs/consistency-analysis.md) in AI-assisted spec-driven development.
+  I [traced requirements to code and tests](https://github.com/mitanuriel/anskaffelsesplatform/blob/main/specs/consistency-analysis.md) and flagged specification gaps.
