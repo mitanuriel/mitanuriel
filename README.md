@@ -2,7 +2,7 @@
 
 I'm a software developer in Denmark, finishing my AP degree in Computer Science. My focus is QA, test automation and release validation. I'm also interested in platform engineering and infrastructure.
 
-![Terminal typing dotnet test and docker build](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=15&duration=2200&pause=1000&repeat=false&color=9973CC&vCenter=true&width=330&height=25&lines=%E2%9D%AF+dotnet+test+%26%26+docker+build+.)
+![Terminal typing dotnet test and docker build](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=15&duration=2200&pause=5000&repeat=true&color=9973CC&vCenter=true&width=330&height=25&lines=%E2%9D%AF+dotnet+test+%26%26+docker+build+.)
 
 ## Projects and contributions
 
@@ -26,3 +26,4 @@ I'm a software developer in Denmark, finishing my AP degree in Computer Science.
 ![A lavender snake winding through my GitHub contribution graph](https://raw.githubusercontent.com/mitanuriel/mitanuriel/refs/heads/snake/snake.svg)
 
 </details>
+
