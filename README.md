@@ -6,17 +6,17 @@ I'm a software developer in Denmark, finishing my AP degree in Computer Science.
 
 ## Projects and contributions
 
-- **[AgentOps Guardian](https://github.com/mitanuriel/agentSecOps_Guardian)**  
-  I [fixed the CI workflow](https://github.com/mitanuriel/agentSecOps_Guardian/pull/7) and automated integration testing.
+- **AgentOps Guardian** [↗](https://github.com/mitanuriel/agentSecOps_Guardian "Open AgentOps Guardian repository")  
+  I fixed the CI workflow and automated integration testing. [PR #7](https://github.com/mitanuriel/agentSecOps_Guardian/pull/7)
 
-- **[gguf-analyzer](https://github.com/mitanuriel/gguf_analyzer)**  
-  I added [CLI commands](https://github.com/mitanuriel/gguf_analyzer/pull/8) for fetching models and reading Hugging Face model cards.
+- **gguf-analyzer** [↗](https://github.com/mitanuriel/gguf_analyzer "Open gguf-analyzer repository")  
+  I added CLI commands for fetching models and reading Hugging Face model cards. [PR #8](https://github.com/mitanuriel/gguf_analyzer/pull/8)
 
-- **[Syncable CLI](https://github.com/syncable-dev/syncable-cli)**  
-  I [implemented commands](https://github.com/syncable-dev/syncable-cli/pull/330) to generate CI/CD pipelines.
+- **Syncable CLI** [↗](https://github.com/syncable-dev/syncable-cli "Open Syncable CLI repository")  
+  I implemented commands to generate CI/CD pipelines. [PR #330](https://github.com/syncable-dev/syncable-cli/pull/330)
 
-- **[Anskaffelsesplatform](https://github.com/mitanuriel/anskaffelsesplatform)**  
-  I [traced requirements to code and tests](https://github.com/mitanuriel/anskaffelsesplatform/blob/main/specs/consistency-analysis.md) and flagged specification gaps.
+- **Anskaffelsesplatform** [↗](https://github.com/mitanuriel/anskaffelsesplatform "Open Anskaffelsesplatform repository")  
+  I traced requirements to code and tests and flagged specification gaps. [PR #43](https://github.com/mitanuriel/anskaffelsesplatform/pull/43)
 
 [![gguf-analyzer CI](https://img.shields.io/github/actions/workflow/status/mitanuriel/gguf_analyzer/ci.yml?branch=master&label=gguf-analyzer%20CI)](https://github.com/mitanuriel/gguf_analyzer/actions/workflows/ci.yml)
 
@@ -26,4 +26,5 @@ I'm a software developer in Denmark, finishing my AP degree in Computer Science.
 ![A lavender snake winding through my GitHub contribution graph](https://raw.githubusercontent.com/mitanuriel/mitanuriel/refs/heads/snake/snake.svg)
 
 </details>
+
 
