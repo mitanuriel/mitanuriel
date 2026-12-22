@@ -1,0 +1,59 @@
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/snake.yml']
+
+permissions: {}
+concurrency: contribution-snake
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            snake.svg?color_snake=#A578DB
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: calendar
+          path: snake.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: draw
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          name: calendar
+      - name: Publish only the animation on the snake branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test -s snake.svg
+          gh auth setup-git
+          git init -q -b snake
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          if git ls-remote --heads origin refs/heads/snake | grep -q refs/heads/snake; then
+            git fetch --depth=1 origin snake
+            git reset --soft FETCH_HEAD
+            git read-tree HEAD
+          fi
+          git add -- snake.svg
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh contribution snake'
+          git push origin HEAD:refs/heads/snake
