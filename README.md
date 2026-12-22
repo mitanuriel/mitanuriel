@@ -1,11 +1,17 @@
 # Hi, I'm Elina 👋
 
-I'm a software developer in Denmark, finishing my AP degree in Computer Science (Datamatiker). My focus is QA, test automation and release validation. I'm also interested in platform engineering and infrastructure.
+I'm a software developer in Denmark, finishing my AP degree in Computer Science (Datamatiker). My focus is QA, test automation and release validation.
 
-I've written unit and integration tests in C# with xUnit and used Playwright to check a deployed .NET app in Chromium. I've also automated deployments with GitHub Actions and Docker Compose.
+## Projects and contributions
 
-## AI-assisted spec-driven development (SDD)
+- **[AgentOps Guardian](https://github.com/mitanuriel/agentSecOps_Guardian)**  
+  A Mistral AI hackathon project that monitors AI agents for prompt injection attempts and workflow failures.
 
-I used a [Vejle Kommune IT procurement case](https://github.com/mitanuriel/anskaffelsesplatform) to study requirements traceability and consistency analysis. I mapped requirements to code and automated tests, then checked where they disagreed or left gaps.
+- **[gguf-analyzer](https://github.com/mitanuriel/gguf_analyzer)**  
+  A Rust command-line tool for inspecting and editing metadata in GGUF model files.
 
-For example, the original specification didn't say how to close a case. The [coverage matrix](https://github.com/mitanuriel/anskaffelsesplatform/blob/main/specs/consistency-analysis.md) links that gap to the revised requirement and the test that verifies it. GitHub Actions checks the specifications and runs the tests.
+- **[Syncable CLI](https://github.com/syncable-dev/syncable-cli)**  
+  I [contributed commands](https://github.com/syncable-dev/syncable-cli/pull/330) that generate CI/CD pipelines for building, testing and deploying software.
+
+- **[Anskaffelsesplatform](https://github.com/mitanuriel/anskaffelsesplatform)**  
+  I used a Vejle Kommune IT procurement case to study [requirements traceability and consistency analysis](https://github.com/mitanuriel/anskaffelsesplatform/blob/main/specs/consistency-analysis.md) in AI-assisted spec-driven development.
